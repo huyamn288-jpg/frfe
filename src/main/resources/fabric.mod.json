@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "plasma-remote",
+  "version": "${version}",
+  "name": "Destroyer Remote",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.RemoteMod"],
+    "client": ["com.example.client.RemoteClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
